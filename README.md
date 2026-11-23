@@ -14,7 +14,7 @@
 
 ### :wave: About Me
 
-Frontend developer at **Haspa Next** in Hamburg, building native apps for iOS and Android plus web. Studying Software-System-Development at the University of Hamburg. With **Stabe Software** I build and ship my own apps and currently work as a forward deployed engineer, building automation solutions for small, owner-led businesses.
+Frontend developer at **Haspa Next** in Hamburg, building native apps for iOS and Android plus web. B.Sc. in Software Engineering from the University of Hamburg. With **Stabe Software** I build and ship my own apps and currently work as a forward deployed engineer, building automation solutions for small, owner-led businesses.
 
 ### :rocket: What I'm Building
 
