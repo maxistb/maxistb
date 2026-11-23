@@ -7,7 +7,7 @@
   <a href="https://www.linkedin.com/in/maximillian-stabe">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://maximillian-stabe.com/">
+  <a href="https://me.stabe-software.com">
     <img src="https://img.shields.io/badge/Portfolio-ff69b4?style=for-the-badge" alt="Portfolio"/>
   </a>
 </div>
