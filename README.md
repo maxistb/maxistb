@@ -2,7 +2,7 @@
   <img src="https://github.com/maxistb.png" width="100" alt="Maximillian Stabe"/>
 
   <h3>Maximillian Stabe</h3>
-  <p>Mobile & Web Developer · Forward Deployed Engineer · 2× Apple Swift Student Challenge Winner</p>
+  <p>Forward Deployed Engineer · Mobile & Web Developer · 2× Apple Swift Student Challenge Winner</p>
 
   <a href="https://www.linkedin.com/in/maximillian-stabe">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
